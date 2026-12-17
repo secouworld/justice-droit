@@ -1,2 +1,17 @@
-# justice-droit
-Projets et idées de logiciels pour les métiers de la justice et du droit.
+# Justice & Droit
+
+Dépôt d’amorçage pour documenter des idées d’outils destinés aux professionnels du droit. Les fonctionnalités proposées restent à concevoir et valider.
+
+## Métiers concernés
+Avocats, juristes, notaires, greffiers, médiateurs et professionnels de la justice.
+
+## Idées de projets
+- Organisation et recherche dans des dossiers juridiques.
+- Agenda d’échéances et de rendez-vous.
+- Veille juridique et gestion de références.
+- Circuit de validation documentaire.
+
+## Démarrage
+Définir les exigences de confidentialité, de contrôle d’accès, de traçabilité et de conservation avant tout prototype. Ne pas publier de documents ou données réelles de clients.
+
+Suivi central : [GITHUB_PROJECTS_SYNC.md](https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md).
